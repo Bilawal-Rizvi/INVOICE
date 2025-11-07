@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+<body>
+    <div class="container">
+        <h1 align="center" >INVOICE</h1>
+        <hr>
+        <div class="items">
+            <select name="" id="selector">
+                <option value="coffee" class="active">coffee</option>
+                <option value="pepsi">pepsi</option>
+                <option value="Chai">Chai</option>
+                <option value="Biscuit">Biscuit</option>
+            </select>
+            </div>
+            <div class="values">
+                <div class="price">
+                    <h3>Price</h3>
+                    <p class="pri">300</p>
+                </div>
+                <div class="quantity">
+                    <h3>Quantity</h3>
+                    <input class="quant" type="number" value="" style="color: white;" onchange="quant()" onclick="quant()">
+                </div>
+                <div class="amount">
+                    <h3>Amount</h3>
+                    <p class="amt"></p>
+                </div>
+                <button class="add">ADD TO BILL</button>
+        </div>
+         <hr>
+         <div class="bill">
+            <div class="names">
+                <h4>Ser no.</h4>
+                <h4>Product</h4>
+                <h4>Qunatity</h4>
+                <h4>Amount</h4>
+
+            </div>
+            <hr>
+            <div class="bill-names">
+                <div class="count">
+                    <!-- <p>1</p>
+                    <p>2</p> -->
+                </div>
+                <div class="product-name">
+                    <!-- <p>Coffee</p>
+                    <p>CHai</p> -->
+                </div>
+                <div class="pro-quantity">
+                    <!-- <p>2</p>
+                    <p>3</p> -->
+                </div>
+                <div class="pro-amount">
+                    <!-- <p>1000</p>
+                    <p>100</p> -->
+                </div>
+         </div>
+         <hr>
+         <div class="total">
+            <p>TotalPrice=<span class="Tot"></span><span></p>
+         </div>
+         <hr>
+            <button class="print">Print</button>
+
+    </div>
+    <script src="invoice.js"></script>
+</body>
+</html>
